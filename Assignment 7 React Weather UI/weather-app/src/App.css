@@ -1,0 +1,46 @@
+.app {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 40px;
+  min-height: 100vh;
+  background: #1a1a1a;
+}
+
+.weather-card {
+  background: #2a2a2a;
+  color: #e0e0e0;
+  border-radius: 12px;
+  padding: 24px 32px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  min-width: 180px;
+  border: 1px solid #333;
+}
+
+.city {
+  margin: 0 0 6px;
+  font-size: 22px;
+  color: #ffffff;
+}
+
+.temp {
+  margin: 0 0 6px;
+  font-size: 36px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.icon {
+  margin: 0 0 6px;
+  font-size: 42px;
+}
+
+.condition {
+  margin: 0;
+  font-size: 16px;
+  text-transform: capitalize;
+  color: #999;
+}
